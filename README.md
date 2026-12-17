@@ -6,7 +6,7 @@ To run the application locally, first install Django using `pip install django`.
 
 The purpose of this application is to provide a simple way for travelers to enter estimated expenses, organize costs into categories, and calculate an overall trip budget. This project helped me practice building interactive web pages, processing form submissions, validating user input, and working with Django's URL routing and template system.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video] https://youtu.be/avWLk1yDdOc
 
 # Web Pages
 
