@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Summary</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f3ef;
+            color: #30352f;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 650px;
+            margin: 20px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 16px;
+        }
+        h1, h2 { color: #49634d; }
+        .expense {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        .total {
+            margin-top: 20px;
+            padding: 18px;
+            background: #eaf0e8;
+            border-radius: 8px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            margin-right: 10px;
+            color: #49634d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Your Trip Summary</h1>
+        <h2>{{ destination }}</h2>
+
+        <p>Here is the estimated breakdown of your trip expenses:</p>
+
+        {% for category, amount in expenses.items %}
+            <div class="expense">
+                <span>{{ category }}</span>
+                <span>${{ amount|floatformat:2 }}</span>
+            </div>
+        {% endfor %}
+
+        <div class="total">
+            Estimated Total: ${{ total|floatformat:2 }}
+        </div>
+
+        <p>Use this estimate to help organize your travel budget!</p>
+
+        <a href="{% url 'trip_planner' %}">Plan Another Trip</a>
+        <a href="{% url 'home' %}">Return Home</a>
+    </div>
+</body>
+</html>

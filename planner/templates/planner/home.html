@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f3ef;
+            color: #30352f;
+            margin: 0;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 45px;
+            background: white;
+            border-radius: 16px;
+        }
+        h1 { color: #49634d; }
+        p { line-height: 1.7; }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 24px;
+            background: #49634d;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        a:hover { background: #354b39; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Plan Your Next Adventure</h1>
+        <p>Welcome to Trip Planner! Organize your next trip,
+        estimate your expenses, and keep your travel budget
+        in one convenient place.</p>
+        <p>Whether you're planning a weekend getaway or a
+        longer vacation, start here to make your trip easier
+        to organize.</p>
+        <a href="{% url 'trip_planner' %}">Start Planning</a>
+    </div>
+</body>
+</html>
